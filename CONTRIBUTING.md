@@ -17,8 +17,8 @@ might not be accepted. All pull requests are reviewed before merging.
 
 Any sensor is welcome, especially popular ones:
 
-- KY-032 (infrared obstacle sensor)
 - DS18B20 (temperature)
 - MPU6050 (accelerometer and gyroscope)
-- HC-SR501 (PIR motion)
 - ADXL345 (accelerometer)
+- DHT11 (temperature and humidity)
+- MAX30102 (heart rate and blood sensor)
