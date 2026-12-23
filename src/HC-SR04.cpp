@@ -37,7 +37,7 @@ digitalWrite(trig, LOW);
     case cm:
       d = t * 0.01715;          // Math to get centimeters
       break;
-    case inch:
+    case in:
       d = t * 0.01715 / 2.54;   // cm to inches
       break;
     default:
