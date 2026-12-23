@@ -2,6 +2,7 @@
 🛠️A place where all the sensors have their code so you don't have to code a sensor from scratch again.
 
 🌟**Mission:** I am looking forward to add all the sensors to this immense "reservoir" of premade code for any project.
+
 ❗What it does is (Step by step):
 1. Let's you define the pins that will be used (*pinMode*)
 2. Will return the data that the software shall give as return
