@@ -22,3 +22,5 @@ Any sensor is welcome, especially popular ones:
 - ADXL345 (accelerometer)
 - DHT11 (temperature and humidity)
 - MAX30102 (heart rate and blood sensor)
+
+**Take into account, boolean type sensors (Whose output are either HIGH or LOW will not be allowed**
