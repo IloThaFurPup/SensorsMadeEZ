@@ -17,9 +17,11 @@ float hcsr04(int metric){
   float t; 
   float d; 
  
-  digitalWrite(trig, HIGH);
-  delay(5);          
-  digitalWrite(trig, LOW);
+digitalWrite(trig, LOW);
+delayMicroseconds(2);
+digitalWrite(trig, HIGH);
+delayMicroseconds(10);
+digitalWrite(trig, LOW);
   
   t = pulseIn(echo, HIGH); 
 
