@@ -3,7 +3,7 @@
 
 enum metric{
   cm,
-  ft
+  in
 };
 
 void hcsr04Begin(int trigPin, int echoPin);
